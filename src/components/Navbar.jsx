@@ -6,7 +6,7 @@ function MyNavbar() {
   return (
     <Navbar bg="dark" variant="dark" expand="lg" className="px-3">
       <Container>
-        <Navbar.Brand>Nikhil's </Navbar.Brand>
+        <Navbar.Brand>Shivshankar </Navbar.Brand>
         <Navbar.Toggle aria-controls="navbarNav" />
         <Navbar.Collapse id="navbarNav" className="justify-content-between">
           <Nav>
@@ -18,10 +18,10 @@ function MyNavbar() {
             <NavLink className="nav-link" to="/contact">Contact</NavLink>
           </Nav>
           <div className="d-flex">
-            <a href="https://github.com/malinikhil793" target="_blank" className="nav-link text-white">
+            <a href="https://github.com/ShivshankarGawali25" target="_blank" className="nav-link text-white">
                 <img src={githubLogo} alt="GitHub" style={{ width: 20, marginRight: 5 }} /> GitHub
             </a>
-            <a href="https://www.linkedin.com/in/nikhil-mali-576198359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" className="nav-link text-white">
+            <a href="www.linkedin.com/in/shivshankar-gawali-a4058a315" target="_blank" className="nav-link text-white">
                 <img src={linkedinLogo} alt="LinkedIn" style={{ width: 20, marginRight: 5 }} /> LinkedIn
             </a>
           </div>

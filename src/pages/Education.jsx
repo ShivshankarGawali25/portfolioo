@@ -7,7 +7,7 @@ function Education() {
       title: "Class 10th",
       front: "10th Grade",
       back: [
-        "School: Sharada Vidyamandir Konheri",
+        "School: Horizon English Medium School Dighi,Pune",
         "Year: 2020",
         
       ]
@@ -16,7 +16,7 @@ function Education() {
       title: "Class 12th",
       front: "12th Grade",
       back: [
-        "School: Netaji Prashala & Jr.Science College Mohol",
+        "School: Horizon English Medium School Dighi,Pune",
         "Year: 2022",
         
       ]
@@ -25,7 +25,7 @@ function Education() {
       title: "Bachelor’s Degree",
       front: "Electrical Engineering",
       back: [
-        "College: S.B.Patil College Of Engineering",
+        "College: Dr.D.Y.Patil Institute of Engineering,Akurdi,Pune",
         "Passing Year: 2026",
         
       ]

@@ -48,7 +48,7 @@ function Projects() {
           <div className="project-card">
             <div className="project-card-inner">
               <div className="project-card-front">
-                <h4>ShopSmart</h4>
+                <h4>Ecommerece Website</h4>
               </div>
               <div className="project-card-back">
                 <p>

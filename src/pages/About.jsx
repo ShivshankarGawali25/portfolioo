@@ -6,7 +6,7 @@ function About() {
       <h2 className="text-center mb-4">About Me</h2>
 
       <p className="about-intro text-center">
-        Hello! I’m Nikhil, a passionate and self-motivated fresher ready to
+        Hello! I’m Shivshankar, a passionate and self-motivated fresher ready to
         kickstart my career in the tech world. I love turning ideas into reality
         through clean, efficient, and creative code.I am frontend developer focused 
         on clean, scalable, and user-friendly interfaces using React and other tools. 

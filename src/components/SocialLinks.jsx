@@ -12,7 +12,7 @@ function SocialLinks() {
         {/* GitHub */}
         <div className="col-md-3 col-6 text-center mb-4">
           <a
-            href="https://github.com/malinikhil793"
+            href="https://github.com/ShivshankarGawali25"
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
@@ -25,7 +25,7 @@ function SocialLinks() {
         {/* LinkedIn */}
         <div className="col-md-3 col-6 text-center mb-4">
           <a
-            href="https://www.linkedin.com/in/nikhil-mali-576198359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            href="www.linkedin.com/in/shivshankar-gawali-a4058a315"
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
